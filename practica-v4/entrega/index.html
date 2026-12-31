@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es-VE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f6f7f2">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="description" content="Ensaya el encuentro de cliente y repartidor de GUUAO en Margarita o Caracas. Todo es ficticio.">
+<title>GUUAO · El código de entrega</title>
+<link rel="icon" href="../../v4/arte/icono.svg">
+<link rel="stylesheet" href="../practica.css?v=2">
+<link rel="stylesheet" href="entrega.css?v=1">
+<script defer src="entrega.js?v=1"></script>
+</head>
+<body>
+<a class="salto" href="#practica">Ir a la decisión</a>
+<header><div class="marco fila">
+<a class="marca" href="../../v4/" aria-label="GUUAO · Ir a la demo"><img src="../../v4/arte/guuao.svg" alt="GUUAO" width="145" height="28"></a>
+<span class="solo">Demo</span>
+<a class="app" href="../">Más casos <span aria-hidden="true">↗</span></a>
+</div></header>
+<main class="marco" id="entrega">
+<div class="frente">
+<div><h1>El código de entrega</h1><p>Prueba el reparto y la recepción aquí.</p></div>
+<div class="cambio">
+<div class="ciudades" role="group" aria-label="Ciudad de prueba">
+<button type="button" data-plaza="margarita" aria-pressed="true">Margarita</button>
+<button type="button" data-plaza="caracas" aria-pressed="false">Caracas</button>
+</div>
+<small id="resetea">Cambiar de ciudad reinicia el caso.</small>
+</div>
+</div>
+<noscript>Se necesita JavaScript para avanzar en el ejercicio. Los pedidos y las decisiones son ficticios.</noscript>
+<div class="experiencia" hidden>
+<aside class="hoja" aria-labelledby="envio">
+<div class="cocina">
+<div class="retrato" aria-hidden="true"></div>
+<div class="titulos"><span id="ubicacion">GUUAO Cocina</span><h2 id="envio">Una reina pepiada</h2><p id="acceso">Casa · Entrada principal</p></div>
+</div>
+<div class="recorrido">
+<div class="horizontal"><span id="ciudad"></span><span id="trayecto"></span></div>
+<ol class="ruta" aria-label="Momentos del pedido">
+<li id="sale"><span>Salida</span><b>11:21</b></li>
+<li id="llega"><span id="llegada-etapa">Prevista</span><b id="llegada"></b></li>
+<li id="recibe"><span id="ultimo">Entrega</span><b id="final">Pendiente</b></li>
+</ol>
+<small class="relleno">Reloj de prueba en hora de Venezuela. Avanza con tus decisiones.</small>
+</div>
+<div class="estado"><span id="sello"></span><p id="descripcion"></p></div>
+</aside>
+<section class="decision" aria-labelledby="etapa ahora accion" id="practica" tabindex="-1">
+<div class="horizontal">
+<div class="etapa" id="etapa"></div><div class="hora"><span id="ahora"></span> <small>VE</small></div>
+</div>
+<div class="tarea">
+<h2 id="accion" tabindex="-1"></h2>
+<p id="contexto"></p>
+</div>
+<div id="estado" role="status" aria-atomic="true"></div>
+<fieldset id="lista" hidden>
+<legend>Revisa cada detalle</legend>
+<label><input type="checkbox">Estoy en la entrada principal de Casa</label>
+<label><input type="checkbox">El precinto está intacto</label>
+<label><input type="checkbox">Hay una bolsa, como indica el pedido</label>
+<small id="restan" role="status"></small>
+</fieldset>
+<div id="botones"></div>
+<div class="finales"><button type="button" id="reinicio">Empezar de nuevo</button><a id="otro" href="../#pedido">Probar otro caso <span aria-hidden="true">→</span></a></div>
+</section>
+</div>
+<section aria-labelledby="pregunta" id="tiempos" hidden>
+<div><h2 id="pregunta">¿Cuándo vale el código?</h2><p id="comparar"></p></div>
+<div id="vencimiento"><span>Si empezara en la cocina</span><strong>11:21 → 11:26</strong><small id="tarde"></small></div>
+</section>
+</main>
+<footer class="marco">
+<p>Ejercicio ficticio. Sin cobros, envíos ni contacto con una central. Al recargar se borran tus decisiones.</p>
+<nav aria-label="Seguir practicando"><a href="../../v4/#comida">Pedir comida en la demo</a><a href="../#sin-pistas">Casos sin pistas</a></nav>
+</footer>
+</body>
+</html>
