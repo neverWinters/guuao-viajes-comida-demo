@@ -10,8 +10,8 @@
 <meta name="description" content="Prueba cinco decisiones ficticias de Viajes y Comida en GUUAO. Sin datos personales ni operaciones reales.">
 <title>GUUAO · Cinco decisiones de Viajes y Comida</title>
 <link rel="icon" href="../v4/arte/icono.svg">
-<link rel="stylesheet" href="./practica.css">
-<script defer src="./practica.js"></script>
+<link rel="stylesheet" href="./practica.css?v=2">
+<script defer src="./practica.js?v=2"></script>
 </head>
 <body>
 <a class="salto" href="#principal">Ir al contenido</a>
@@ -22,8 +22,8 @@
 </div></header>
 <main class="marco" id="principal" tabindex="-1">
 <div class="plana">
-<div><span class="serie">VIAJES Y COMIDA</span><h1>¿Qué harías tú?</h1></div>
-<p class="bajada">Toma cinco decisiones desde distintos perfiles. Todo es ficticio. No hay cobros ni atención de emergencias.</p>
+<div><span class="serie">VIAJES Y COMIDA</span><h1 id="titulo" tabindex="-1">¿Qué harías tú?</h1></div>
+<p class="bajada" id="bajada">Toma cinco decisiones desde distintos perfiles. Todo es ficticio. No hay cobros ni atención de emergencias.</p>
 </div>
 <nav id="pasos" aria-label="Elige una situación">
 <a href="#pedido"><b>1</b> <span>Pedido</span><i class="lector"></i></a>
@@ -51,15 +51,19 @@
 </article>
 </div></div>
 <div id="resumen" hidden>
-<div class="resumen"><div><span class="serie">TUS ELECCIONES</span><h2 id="final" tabindex="-1">Lo que conviene recordar</h2><p id="orientacion"></p></div><ol id="aprendizajes"></ol></div>
-<div class="pie-res"><button class="principal" type="button" id="reiniciar">Repetir la práctica</button><a class="sim" href="../v4/#recorridos">Ver los 20 recorridos de la app →</a></div>
+<div class="resumen"><div><span class="serie">TUS ELECCIONES</span><h2 id="final" tabindex="-1">Lo que conviene recordar</h2><p id="orientacion"></p><a class="principal otra" href="#sin-pistas">Cambiar las condiciones →</a></div><ol id="aprendizajes"></ol></div>
+<div class="pie-res"><button class="segundo" type="button" id="reiniciar">Repetir la práctica</button><a class="sim" href="../v4/#recorridos">Ver los 20 recorridos de la app →</a></div>
 </div>
-<div class="pie-juego"><p id="cuenta" role="status" aria-live="polite">0 de 5 decisiones</p>
+<div id="nuevo" hidden>
+<div id="ejercicios"></div>
+<div class="pie-res"><a href="#pedido" class="principal" id="inicial">Volver a la práctica</a><a href="../v4/#recorridos" class="sim">Probar en GUUAO ↗</a></div>
+</div>
+<div id="pie" class="pie-juego"><p id="cuenta" role="status" aria-live="polite">0 de 5 respondidas</p>
 <button type="button" class="texto" id="resumir" hidden>Ver mis respuestas</button>
 <a id="omitir" href="#relevo">Ver otro caso →</a>
 </div>
 </main>
 <footer class="marco">
 <p>Las elecciones solo duran en esta pestaña. Al recargar se borran.</p>
-<nav aria-label="Otras prácticas"><a href="../v4/#sala">Probar con otra persona</a><a href="../v4/#turno/margarita">Ensayar la guardia</a><a href="../v4/#privacidad">Privacidad</a></nav>
+<nav aria-label="Otras prácticas"><a id="otra" href="#sin-pistas">Probar sin pistas</a><a href="../v4/#sala">Probar con otra persona</a><a href="../v4/#turno/margarita">Ensayar la guardia</a><a href="../v4/#privacidad">Privacidad</a></nav>
 </footer></body></html>

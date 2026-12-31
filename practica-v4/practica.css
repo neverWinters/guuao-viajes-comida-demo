@@ -154,3 +154,17 @@ footer nav{gap:19px}
 
 .lector{position:absolute;width:1px;height:1px;clip-path:inset(50%);white-space:nowrap;overflow:hidden}
 @media(max-width:870px){#pasos [aria-current] b{color:white;background:transparent}#pasos a.lista:not([aria-current]) b{background:var(--menta)}}
+#titulo:focus{outline:none}.otra,.segundo{margin-top:16px}.principal{text-decoration:none;text-align:center}.segundo{margin:0;border-radius:15px;border:1px solid var(--pino);padding:12px 16px}
+#nuevo{padding-bottom:35px}
+#ejercicios{display:grid;gap:16px;counter-reset:num}
+#ejercicios article{display:flex;gap:clamp(15px,2.2vw,28px);padding:clamp(17px,2.3vw,31px);border-radius:23px;background:white;border:1px solid var(--linea)}
+#ejercicios article>b{align-self:flex-start;display:grid;place-items:center;flex-shrink:0;min-width:2.5rem;min-height:2.5rem;border-radius:50%;background:var(--crema);color:var(--tostado)}
+#ejercicios article:nth-child(2n)>b{background:var(--menta);color:var(--pino)}
+#ejercicios article>div{flex:1}
+#ejercicios article>div>p{color:var(--pino);font-size:.92rem;font-weight:600}
+#ejercicios h2{font-size:clamp(1.1rem,2vw,1.42rem);font-weight:500;line-height:1.43;max-width:64ch;letter-spacing:-.023em;margin:5px 0 11px}
+#ejercicios summary{min-height:46px;cursor:pointer;color:var(--pino);font-weight:600;padding:10px 0;font-size:.94rem}
+#ejercicios summary:focus-visible{outline:3px solid #175aca;outline-offset:2px}
+.regla{background:#eff6f0;border-radius:16px;padding:19px;margin-top:10px}.regla h3{font-size:1.1rem;line-height:1.35}.regla p{margin-top:7px;font-size:.95rem;color:var(--dim);max-width:72ch}
+@media(max-width:530px){#ejercicios article{position:relative;display:block;border-radius:19px}#ejercicios article>b{position:absolute;top:14px;left:14px;min-width:2rem;min-height:2rem}#ejercicios article>div>p{margin-left:2.36rem;min-height:2rem}#ejercicios h2{margin:7px 0}.regla{padding:13px}}
+
