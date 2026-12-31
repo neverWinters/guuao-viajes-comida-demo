@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es-VE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f6f7f2">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="description" content="Prueba cinco decisiones ficticias de Viajes y Comida en GUUAO. Sin datos personales ni operaciones reales.">
+<title>GUUAO · Cinco decisiones de Viajes y Comida</title>
+<link rel="icon" href="../v4/arte/icono.svg">
+<link rel="stylesheet" href="./practica.css">
+<script defer src="./practica.js"></script>
+</head>
+<body>
+<a class="salto" href="#principal">Ir al contenido</a>
+<header><div class="marco fila">
+<a class="marca" href="../v4/" aria-label="GUUAO · Ir a la demo"><img src="../v4/arte/guuao.svg" alt="GUUAO" width="145" height="28"></a>
+<span class="solo">Demo</span>
+<a class="app" href="../v4/">Abrir GUUAO <span aria-hidden="true">↗</span></a>
+</div></header>
+<main class="marco" id="principal" tabindex="-1">
+<div class="plana">
+<div><span class="serie">VIAJES Y COMIDA</span><h1>¿Qué harías tú?</h1></div>
+<p class="bajada">Toma cinco decisiones desde distintos perfiles. Todo es ficticio. No hay cobros ni atención de emergencias.</p>
+</div>
+<nav id="pasos" aria-label="Elige una situación">
+<a href="#pedido"><b>1</b> <span>Pedido</span><i class="lector"></i></a>
+<a href="#relevo"><b>2</b> <span>Relevo</span><i class="lector"></i></a>
+<a href="#aviso"><b>3</b> <span>Aviso</span><i class="lector"></i></a>
+<a href="#caja"><b>4</b> <span>Caja</span><i class="lector"></i></a>
+<a href="#salida"><b>5</b> <span>Salida</span><i class="lector"></i></a>
+</nav>
+<noscript>Abre esta práctica en un navegador con JavaScript o usa el enlace de GUUAO.</noscript>
+<div id="juego" hidden>
+<div class="escena" id="escena" aria-labelledby="rol" role="region" tabindex="-1">
+<div class="fila enunciado"><span id="rol"></span><span id="orden"></span></div>
+<div class="muestra" id="vitrina"></div>
+</div>
+<div class="actua">
+<h2 id="pregunta" tabindex="-1"></h2>
+<div id="opciones" role="group" aria-labelledby="pregunta"></div>
+<article id="explicacion" aria-labelledby="resultado" hidden>
+<div class="etiqueta" id="respuesta"></div>
+<h3 id="resultado" tabindex="-1"></h3><p id="detalle"></p>
+<div class="comprobar" id="dato"></div>
+<p id="propia"></p>
+<button type="button" class="principal" id="sigue">Continuar</button>
+<p id="pista"></p><a class="sim" id="ejemplo" href="../v4/" target="_blank" rel="noopener noreferrer">Probar en la demo ↗</a>
+</article>
+</div></div>
+<div id="resumen" hidden>
+<div class="resumen"><div><span class="serie">TUS ELECCIONES</span><h2 id="final" tabindex="-1">Lo que conviene recordar</h2><p id="orientacion"></p></div><ol id="aprendizajes"></ol></div>
+<div class="pie-res"><button class="principal" type="button" id="reiniciar">Repetir la práctica</button><a class="sim" href="../v4/#recorridos">Ver los 20 recorridos de la app →</a></div>
+</div>
+<div class="pie-juego"><p id="cuenta" role="status" aria-live="polite">0 de 5 decisiones</p>
+<button type="button" class="texto" id="resumir" hidden>Ver mis respuestas</button>
+<a id="omitir" href="#relevo">Ver otro caso →</a>
+</div>
+</main>
+<footer class="marco">
+<p>Las elecciones solo duran en esta pestaña. Al recargar se borran.</p>
+<nav aria-label="Otras prácticas"><a href="../v4/#sala">Probar con otra persona</a><a href="../v4/#turno/margarita">Ensayar la guardia</a><a href="../v4/#privacidad">Privacidad</a></nav>
+</footer></body></html>
